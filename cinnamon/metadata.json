@@ -1,0 +1,11 @@
+{
+    "uuid": "Ant-Bloody",
+    "name": "Ant-Bloody",
+    "description": "Ant-Bloody theme for Cinnamon and GTK 3/4",
+    "version": "2.0",
+    "cinnamon-version": [
+        "6.4",
+        "6.8"
+    ],
+    "last-edited": 1797292800
+}
